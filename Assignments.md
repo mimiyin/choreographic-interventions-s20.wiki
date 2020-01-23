@@ -1,4 +1,4 @@
-## Week 1: GLOW Blog Post
+## Week 1: Response to GLOW
    * Name, [Title](Link to blog post)
 
 ## Week 2: Random Pathways
