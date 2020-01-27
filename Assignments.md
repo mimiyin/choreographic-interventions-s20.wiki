@@ -6,7 +6,7 @@ Sam, Sarah, Gioia [Assignment 0] (https://editor.p5js.org/sdlanda77/sketches/BmM
 Sam, Sarah, Gioia [Assignment 0] (https://editor.p5js.org/sarah-yasmine/sketches/2i8NdmPL5)
 
 Vasudha Rengarajan, Christine Zou [Assignment 0] (https://editor.p5js.org/vasudharengarajan/present/67DBjUu3c)
-
+Christine Zou, Vasudha Rengarajan [Initial Sketch] (https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
 
 
 ***
