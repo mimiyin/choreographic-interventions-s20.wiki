@@ -8,6 +8,7 @@ Sam, Sarah, Gioia [Assignment 0] (https://editor.p5js.org/sarah-yasmine/sketches
 Vasudha Rengarajan, Christine Zou [Assignment 0] (https://editor.p5js.org/vasudharengarajan/present/67DBjUu3c)
 Christine Zou, Vasudha Rengarajan [Initial Sketch] (https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
 
+Maanvi Singhee, Adele Chi, [Assignment 0] (https://editor.p5js.org/maanvi98/sketches/nBOSw2rxR)
 
 ***
 
