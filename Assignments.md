@@ -13,10 +13,3 @@ Christine Zou, Vasudha Rengarajan [Initial Sketch] (https://editor.p5js.org/chri
 
 Maanvi Singhee, Adele Chi, [Assignment 0] (https://editor.p5js.org/maanvi98/sketches/nBOSw2rxR)
 
-***
-
-## Week 1: Response to GLOW
-   * Name, [Title](Link to blog post)
-
-## Week 2: Random Pathways
-  * Names, [Title](Embed Link), [Code](Sketch Link)
