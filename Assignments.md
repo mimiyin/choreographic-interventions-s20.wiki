@@ -1,5 +1,5 @@
 ## Week 1: Opening Sketch Round 2
-   * Name1, Name2, [Title of Sketch](Link to sketch.)
+   * Name1, Name2, [Give it a real title!](Link to sketch.)
 
 ## Week 0: Opening Sketch
 Fill out the following syntax template to post a link to your sketch. If you are logged into Github, you should see a Green Edit button in upper right hand corner of the screen.
