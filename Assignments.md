@@ -12,4 +12,5 @@ Fill out the following syntax template to post a link to your sketch. If you are
 Christine Zou
    * Vasudha Rengarajan [Initial Sketch](https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
    * Maanvi Singhee, Adele Chi, [Assignment 0](https://editor.p5js.org/maanvi98/sketches/nBOSw2rxR)
+   * Sophie Paquette, Maya Hamlet [Assignment 0](https://editor.p5js.org/sophiepaquette/sketches/lfh4wFvRH)
 
