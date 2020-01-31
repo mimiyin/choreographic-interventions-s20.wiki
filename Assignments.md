@@ -9,8 +9,7 @@ Fill out the following syntax template to post a link to your sketch. If you are
    * Sam, Sarah, Gioia [Assignment 0](https://editor.p5js.org/sarah-yasmine/sketches/2i8NdmPL5)
    * Sam, Sarah, Gioia [Assignment 0](https://editor.p5js.org/gsv2107/sketches/Tw22Cfq_6)
    * Vasudha Rengarajan, Christine Zou [Assignment 0](https://editor.p5js.org/vasudharengarajan/present/67DBjUu3c)
-Christine Zou
-   * Vasudha Rengarajan [Initial Sketch](https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
+   * Christine Zou, Vasudha Rengarajan [Initial Sketch](https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
    * Maanvi Singhee, Adele Chi, [Assignment 0](https://editor.p5js.org/maanvi98/sketches/nBOSw2rxR)
    * Sophie Paquette, Maya Hamlet [Assignment 0](https://editor.p5js.org/sophiepaquette/sketches/lfh4wFvRH)
 
