@@ -1,5 +1,5 @@
 ## Week 1: Opening Sketch Round 2
-   * Name1, Name2, [Give it a real title!](Link to sketch.)
+   * Sam, Sarah, Gioia [Dizzy Dot Dance (aka DDD)](https://editor.p5js.org/sdlanda77/present/wbz7fdwz)
 
 ## Week 0: Opening Sketch
 Fill out the following syntax template to post a link to your sketch. If you are logged into Github, you should see a Green Edit button in upper right hand corner of the screen.
@@ -12,4 +12,3 @@ Fill out the following syntax template to post a link to your sketch. If you are
    * Christine Zou, Vasudha Rengarajan [Initial Sketch](https://editor.p5js.org/christinejzou56/present/WHFxB1eL6)
    * Maanvi Singhee, Adele Chi, [Assignment 0](https://editor.p5js.org/maanvi98/sketches/nBOSw2rxR)
    * Sophie Paquette, Maya Hamlet [Assignment 0](https://editor.p5js.org/sophiepaquette/sketches/lfh4wFvRH)
-
