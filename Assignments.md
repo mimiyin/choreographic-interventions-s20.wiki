@@ -3,6 +3,7 @@
    * Maanvi, Adele, [Assignment 1](https://editor.p5js.org/maanvi98/sketches/Ay0MgVnP)
 * Christine, Vasudha [mango](https://editor.p5js.org/christinejzou56/sketches/ky6fZlkS)
 * Madi, Emma [laced cyclone](https://editor.p5js.org/tarobao/sketches/XCqek1MN)
+* Sophie (this doesn't work - I am trying to get a dot to loop but my screen keeps freezing. can't figure it out. I included the code here so someone can help me with what I'm doing wrong) [I'm sorry.](https://editor.p5js.org/sophiepaquette/sketches/VbGf550e)  
 ## Week 0: Opening Sketch
 Fill out the following syntax template to post a link to your sketch. If you are logged into Github, you should see a Green Edit button in upper right hand corner of the screen.
    * Name1, Name2, [Title of Sketch](Link to sketch.)
