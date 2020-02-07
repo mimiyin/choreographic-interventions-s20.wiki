@@ -1,3 +1,8 @@
+## Week 2: Linear Pathways
+   * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
+
+***
+
 ## Week 1: Opening Sketch Round 2
    * Sam, Sarah, Gioia [Dizzy Dot Dance (aka DDD)](https://editor.p5js.org/sdlanda77/present/wbz7fdwz)
    * Maanvi, Adele, [Assignment 1](https://editor.p5js.org/maanvi98/sketches/Ay0MgVnP)
