@@ -1,8 +1,7 @@
 * Start position
 * End position
-* Start facing
-* End facing
-* Direction of movement (angle in relation to line)
+* Facing (angle in relation to the line)
+* Direction of movement (angle in relation to the line)
 * Pausing / Stopping, where do you pause / stop? Before the line, after the line? On the line?
 * Do you cross the line?
 * The spaces around the line: in front of it, behind it, to it's left, to it's right, above the line.
