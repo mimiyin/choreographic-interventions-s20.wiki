@@ -1,0 +1,13 @@
+* Start position
+* End position
+* Start facing
+* End facing
+* Direction of movement (angle in relation to line)
+* Pausing, where do you pause? Before the line, after the line? On the line?
+* Do you cross the line?
+* The spaces around the line: in front of it, behind it, to it's left, to it's right, above the line.
+* Level of your body relative to the line.
+* Shape of your body relative to the line. What lines does your body arrangement imply?
+* Distance from the line. Can you create a clear relationship even when you're far away from the line?
+
+What would it mean to be in a steering relationship with the line?
