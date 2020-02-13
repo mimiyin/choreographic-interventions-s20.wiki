@@ -24,5 +24,5 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ***
 
-Week 3: Functions with Returns
+## Week 3: Functions with Returns
    * Name, [Title of Sketch](Link to Sketch)
