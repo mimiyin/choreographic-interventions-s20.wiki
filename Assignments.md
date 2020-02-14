@@ -10,6 +10,7 @@
 * Adele and Shivani [link to sketch with code](https://editor.p5js.org/lokoshiv/sketches/Dj-tarcv) [link to present mode of sketch](https://editor.p5js.org/lokoshiv/present/Dj-tarcv)
 * Youngmin and Sophie, [Link to drawings, videos](https://docs.google.com/document/d/1UNWH5at6G-_E-I_3ty7N2YtRP6Th8QgI80j-1Dtq4Ag/edit?usp=sharing), [Link to sketch with code](https://editor.p5js.org/yumminny/sketches/2-Mv-5Ga), [Link to present mode of sketch](https://editor.p5js.org/yumminny/present/2-Mv-5Ga)
 * Madi, Defne [Sketch](https://editor.p5js.org/defneone/present/23CoNand)
+*Gioia, Joy [sketches] (https://docs.google.com/document/d/1eO01udfgdeAKAFNp9BtcVlRQOLJUAmkq697wqyYMUfY/edit?usp=sharing), [sketch] https://editor.p5js.org/joyantwi/sketches/ZIqrFnh9, [present] https://editor.p5js.org/joyantwi/present/ZIqrFnh9 
 
 ***
 
