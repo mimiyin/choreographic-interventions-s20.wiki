@@ -3,7 +3,7 @@
    * Rae, Vasudha, [Link to drawings, videos](https://docs.google.com/document/d/1dsx1dPd6mHN-rbpNmqLnB7mQ7ybyIO1CbV6O1h4cEqQ/edit?usp=sharing), [Link to sketch with code](https://editor.p5js.org/hooorae/sketches/sr9W6Y44), [Link to present mode of sketch](https://editor.p5js.org/hooorae/present/sr9W6Y44)
 * Christine, Nicole, [Link to drawings](https://drive.google.com/file/d/1JmPu05hHbIK8IR4FBVROiBZUftTqcPTk/view?usp=sharing), [Link to sketch with code](https://editor.p5js.org/christinejzou56/sketches/N82xSAEw), [Link to presentation mode](https://editor.p5js.org/christinejzou56/present/N82xSAEw)
 
-* Maanvi [Link to drawings](), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/sRqcVMdZ)
+* Maanvi [Link to drawings](https://docs.google.com/document/d/e/2PACX-1vRDcLd6YfOLfrLaK1c9SuZxQ4OjZieFPciaHrmSHFwsFedZG53Ukf5BXu6SL1djsjZ88uRJLoS4LJyb/pub), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/sRqcVMdZ)
 ***
 
 ## Week 1: Opening Sketch Round 2
