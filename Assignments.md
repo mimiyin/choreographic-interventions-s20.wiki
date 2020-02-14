@@ -5,6 +5,7 @@
 * Adi, Emma, [Link to sketch with code](https://editor.p5js.org/tarobao/sketches/BrCJAs0u), [Link to present mode of sketch](https://editor.p5js.org/tarobao/present/BrCJAs0u)
 
 * Maanvi [Link to drawings](https://docs.google.com/document/d/e/2PACX-1vRDcLd6YfOLfrLaK1c9SuZxQ4OjZieFPciaHrmSHFwsFedZG53Ukf5BXu6SL1djsjZ88uRJLoS4LJyb/pub), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/sRqcVMdZ)
+* Tina & Sam [Link to drawings](https://docs.google.com/presentation/d/1KvLHjJOlB7IL2DaXkFuFICYaT7nM8KL7Wl04MEOO94E/edit?usp=sharing)
 ***
 
 ## Week 1: Opening Sketch Round 2
