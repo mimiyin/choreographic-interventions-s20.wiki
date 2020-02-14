@@ -6,7 +6,7 @@
   * Fernando, Sarah, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/fernandogregor-io/sketches/9cqi-k_2), [Link to present mode of sketch](https://editor.p5js.org/fernandogregor-io/present/9cqi-k_2)
 * Elizabeth, Sarah [Link to sketch with Code](https://editor.p5js.org/dangerbailey/sketches/FaClRSeY), [Link to presentation mode](https://editor.p5js.org/dangerbailey/present/FaClRSeY)
 * Maanvi [Link to drawings](https://docs.google.com/document/d/e/2PACX-1vRDcLd6YfOLfrLaK1c9SuZxQ4OjZieFPciaHrmSHFwsFedZG53Ukf5BXu6SL1djsjZ88uRJLoS4LJyb/pub), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/sRqcVMdZ)
-* Tina & Sam [Link to drawings](https://docs.google.com/presentation/d/1KvLHjJOlB7IL2DaXkFuFICYaT7nM8KL7Wl04MEOO94E/edit?usp=sharing)
+* Tina & Sam [Link to drawings](https://docs.google.com/presentation/d/1KvLHjJOlB7IL2DaXkFuFICYaT7nM8KL7Wl04MEOO94E/edit?usp=sharing) [Link to sketch](https://editor.p5js.org/sdlanda77/present/90yjJnOy)
 ***
 
 ## Week 1: Opening Sketch Round 2
