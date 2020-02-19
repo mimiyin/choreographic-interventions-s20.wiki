@@ -42,3 +42,4 @@ Fill out the following syntax template to post a link to your sketch. If you are
 * Adele, [Sketch 2/18](https://editor.p5js.org/ac4297/sketches/pB8WNY06)
 * Gioia, [Assignment 3] (https://editor.p5js.org/gsv2107/sketches/Kv6i1xw7)
 * Sarah, [Assignment 3] (https://editor.p5js.org/sarah-yasmine/sketches/sAg4yC4K)
+* Sophie, [Assignment 3] (https://editor.p5js.org/sophiepaquette/sketches/Rdt44KZ8)
