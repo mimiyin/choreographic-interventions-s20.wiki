@@ -37,4 +37,5 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ## Week 3: Functions with Returns
    * Name, [Title of Sketch](Link to Sketch)
-*Maanvi, [In class Assignment 3](https://editor.p5js.org/maanvi98/sketches/CPjOWZfj)
+
+* Maanvi, [In class Assignment 3](https://editor.p5js.org/maanvi98/sketches/CPjOWZfj)
