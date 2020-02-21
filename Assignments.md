@@ -1,3 +1,8 @@
+### Week 4: Circular Pathways
+   * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
+
+***
+
 ## Week 2: Linear Pathways
    * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
    * Rae, Vasudha, [Link to drawings, videos](https://docs.google.com/document/d/1dsx1dPd6mHN-rbpNmqLnB7mQ7ybyIO1CbV6O1h4cEqQ/edit?usp=sharing), [Link to sketch with code](https://editor.p5js.org/hooorae/sketches/sr9W6Y44), [Link to present mode of sketch](https://editor.p5js.org/hooorae/present/sr9W6Y44)
@@ -44,10 +49,10 @@ Fill out the following syntax template to post a link to your sketch. If you are
 * Sarah, [Assignment 3] (https://editor.p5js.org/sarah-yasmine/sketches/sAg4yC4K)
 * Sophie, [Assignment 3](https://editor.p5js.org/sophiepaquette/sketches/Rdt44KZ8)
 
+***
+
 ### Week 4: Classes and Objects
    * Name, [Title of Sketch](Link to Sketch)
 
-***
 
-### Week 4: Circular Pathways
-   * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
+
