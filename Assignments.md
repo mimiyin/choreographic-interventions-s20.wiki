@@ -46,3 +46,8 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ### Week 4: Classes and Objects
    * Name, [Title of Sketch](Link to Sketch)
+
+***
+
+### Week 4: Circular Pathways
+   * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
