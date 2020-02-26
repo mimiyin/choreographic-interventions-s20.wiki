@@ -53,6 +53,7 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ## Week 4: Classes and Objects
    * Name, [Title of Sketch](Link to Sketch)
+* Sophie, [Week 4](https://editor.p5js.org/sophiepaquette/sketches/Rdt44KZ8)
 
 ***
 
