@@ -55,6 +55,7 @@ Fill out the following syntax template to post a link to your sketch. If you are
    * Name, [Title of Sketch](Link to Sketch)
 * Sophie, [Week 4](https://editor.p5js.org/sophiepaquette/sketches/Rdt44KZ8)
 * Sarah, [Week 4](https://editor.p5js.org/sarah-yasmine/sketches/2xTyNYeh)
+* Adele, [Week 4](https://editor.p5js.org/ac4297/sketches/pB8WNY06)
 
 ***
 
