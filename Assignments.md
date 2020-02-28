@@ -1,7 +1,7 @@
 ## Week 4: Circular Pathways
    * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
    * Adele and Tina, [Drawings](https://docs.google.com/presentation/d/1Rny3VI2j3i7IBRSV5i_0lAgM1dMHNtgpJmS3eCFkJZs/edit?usp=sharing), [Sketch with Code](https://editor.p5js.org/falsesugar/sketches/-AoXjud9), [Sketch in Present Mode](https://editor.p5js.org/falsesugar/embed/-AoXjud9)
-   * Fernando and Sarah, [Link to drawings, videos](url), [Sketch with code](https://editor.p5js.org/fernandogregor-io/sketches/mEqS4Wh-), [Present mode of sketch](https://editor.p5js.org/fernandogregor-io/present/mEqS4Wh-)
+   * Fernando and Sarah, [Link to drawings, videos](https://fernandogregor.io/2020/02/28/choreographic-interventions-circular-pathways/), [Sketch with code](https://editor.p5js.org/fernandogregor-io/sketches/mEqS4Wh-), [Present mode of sketch](https://editor.p5js.org/fernandogregor-io/present/mEqS4Wh-)
 * Elizabeth, Adi and Maanvi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/3aILOGEp), [Link to present mode of sketch](https://editor.p5js.org/maanvi98/present/3aILOGEp)
 * Christine, Rae [Link to drawings](https://drive.google.com/file/d/1XxJM4GTxI4epJGcqpbIuxFX-cRs_Plk9/view?usp=sharing), [Sketch with code](https://editor.p5js.org/hooorae/sketches/i2YhBfEX), [Present mode](https://editor.p5js.org/hoorae/present/i2YhBfEX)
 * Defne, Vasudha: [Link to drawing](https://defneonenitp.tumblr.com/post/611230691451158528/choreographic-interventions-assignment-study-no), [link to code](https://editor.p5js.org/defneone/sketches/5S8DTGZE), [link to present](https://editor.p5js.org/defneone/present/5S8DTGZE)
