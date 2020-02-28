@@ -7,6 +7,7 @@
 * Defne, Vasudha: [Link to drawing](https://defneonenitp.tumblr.com/post/611230691451158528/choreographic-interventions-assignment-study-no), [link to code](https://editor.p5js.org/defneone/sketches/5S8DTGZE), [link to present](https://editor.p5js.org/defneone/present/5S8DTGZE)
 * Sarah B., Sophie, [Link to present mode](https://editor.p5js.org/sib2118/present/OjBdnSUE)
 * Youngmin and Madi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/yumminny/sketches/0DiRS_MLs), [Link to present mode of sketch](https://editor.p5js.org/yumminny/present/0DiRS_MLs)
+* Sam and Joy [Link to Present](https://editor.p5js.org/sdlanda77/present/Ebt-szq6), [Link to code](https://editor.p5js.org/sdlanda77/sketches/Ebt-szq6)
 
 ***
 
