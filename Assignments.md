@@ -5,7 +5,7 @@
 * Elizabeth, Adi and Maanvi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/3aILOGEp), [Link to present mode of sketch](https://editor.p5js.org/maanvi98/present/3aILOGEp)
 * Christine, Rae [Link to drawings](https://drive.google.com/file/d/1XxJM4GTxI4epJGcqpbIuxFX-cRs_Plk9/view?usp=sharing), [Sketch with code](https://editor.p5js.org/hooorae/sketches/i2YhBfEX), [Present mode](https://editor.p5js.org/hoorae/present/i2YhBfEX)
 * Defne, Vasudha: [Link to drawing](https://defneonenitp.tumblr.com/post/611230691451158528/choreographic-interventions-assignment-study-no), [link to code](https://editor.p5js.org/defneone/sketches/5S8DTGZE), [link to present](https://editor.p5js.org/defneone/present/5S8DTGZE)
-* Sarah B., Sophie, [Link to present mode](https://editor.p5js.org/sib2118/present/OjBdnSUE)
+* Sarah B., Sophie, [Link to drawings](https://drive.google.com/open?id=13Uh2PbTiCRGCd1msMPv-sgiZB5EQATYi), [Link to sketch with code](https://editor.p5js.org/sib2118/sketches/OjBdnSUE), [Link to present mode](https://editor.p5js.org/sib2118/present/OjBdnSUE)
 * Youngmin and Madi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/yumminny/sketches/0DiRS_MLs), [Link to present mode of sketch](https://editor.p5js.org/yumminny/present/0DiRS_MLs)
 * Sam and Joy [Link to Present](https://editor.p5js.org/sdlanda77/present/Ebt-szq6), [Link to code](https://editor.p5js.org/sdlanda77/sketches/Ebt-szq6)
 * Nicole and Emma [Link to Present](https://editor.p5js.org/tarobao/present/PE_omTKc), [Link to sketch with code](https://editor.p5js.org/tarobao/sketches/PE_omTKc)
