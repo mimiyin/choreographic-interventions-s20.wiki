@@ -1,5 +1,6 @@
 ## Week 4: Circular Pathways
    * Names, [Link to drawings, videos](url), [Link to sketch with code](url), [Link to present mode of sketch](url)
+   * Adele and Tina, [Drawings](https://docs.google.com/presentation/d/1Rny3VI2j3i7IBRSV5i_0lAgM1dMHNtgpJmS3eCFkJZs/edit?usp=sharing), [Sketch with Code](https://editor.p5js.org/falsesugar/sketches/-AoXjud9), [Sketch in Present Mode](https://editor.p5js.org/falsesugar/embed/-AoXjud9)
 
 ***
 
