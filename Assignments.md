@@ -8,6 +8,7 @@
 * Sarah B., Sophie, [Link to present mode](https://editor.p5js.org/sib2118/present/OjBdnSUE)
 * Youngmin and Madi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/yumminny/sketches/0DiRS_MLs), [Link to present mode of sketch](https://editor.p5js.org/yumminny/present/0DiRS_MLs)
 * Sam and Joy [Link to Present](https://editor.p5js.org/sdlanda77/present/Ebt-szq6), [Link to code](https://editor.p5js.org/sdlanda77/sketches/Ebt-szq6)
+* Nicole and Emma [Link to Present](https://editor.p5js.org/tarobao/present/PE_omTKc), [Link to sketch with code](https://editor.p5js.org/tarobao/sketches/PE_omTKc)
 
 ***
 
