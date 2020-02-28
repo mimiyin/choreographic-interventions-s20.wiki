@@ -4,7 +4,7 @@
    * Fernando and Sarah, [Link to drawings, videos](url), [Sketch with code](https://editor.p5js.org/fernandogregor-io/sketches/mEqS4Wh-), [Present mode of sketch](https://editor.p5js.org/fernandogregor-io/present/mEqS4Wh-)
 * Elizabeth, Adi and Maanvi, [Link to drawings, videos](url), [Link to sketch with code](https://editor.p5js.org/maanvi98/sketches/3aILOGEp), [Link to present mode of sketch](https://editor.p5js.org/maanvi98/present/3aILOGEp)
 * Christine, Rae [Link to drawings](https://drive.google.com/file/d/1XxJM4GTxI4epJGcqpbIuxFX-cRs_Plk9/view?usp=sharing), [Sketch with code](https://editor.p5js.org/hooorae/sketches/i2YhBfEX), [Present mode](https://editor.p5js.org/hoorae/present/i2YhBfEX)
-* Defne, Vasudha: [Link to drawing](https://defneonenitp.tumblr.com/post/611230691451158528/choreographic-interventions-assignment-study-no), [link to code](https://editor.p5js.org/defneone/sketches/5S8DTGZE), [link to present](hhttps://editor.p5js.org/defneone/present/5S8DTGZE)
+* Defne, Vasudha: [Link to drawing](https://defneonenitp.tumblr.com/post/611230691451158528/choreographic-interventions-assignment-study-no), [link to code](https://editor.p5js.org/defneone/sketches/5S8DTGZE), [link to present](https://editor.p5js.org/defneone/present/5S8DTGZE)
 
 ***
 
