@@ -16,7 +16,7 @@ Please point the IP address of your sketch to 'localhost'.
 * Defne, [code](https://editor.p5js.org/defneone/sketches/kYzloJh4)
 * Emma, [code](https://editor.p5js.org/tarobao/sketches/gzGTwmzh)
 * Adele, [code](https://editor.p5js.org/ac4297/sketches/j2WxnRC9)
-
+* Joy, [code](https://editor.p5js.org/joyantwi/sketches/ArZ1DOjP)
 
 ***
 
