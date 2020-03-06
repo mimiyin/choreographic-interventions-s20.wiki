@@ -8,6 +8,7 @@ Please point the IP address of your sketch to 'localhost'.
    * Sam, Gioia [code](https://editor.p5js.org/gsv2107/sketches/1dtFvgUsf)
    * Youngmin, [code](https://editor.p5js.org/yumminny/sketches/isAruoeU)
 * Christine [code](https://editor.p5js.org/christinejzou56/sketches/l_HtVzBp)
+* Sophie [code](https://editor.p5js.org/sophiepaquette/sketches/3f2K4aJk)
 
 
 
