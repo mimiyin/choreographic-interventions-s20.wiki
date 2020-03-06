@@ -12,7 +12,7 @@ Please point the IP address of your sketch to 'localhost'.
 * Sophie [code](https://editor.p5js.org/sophiepaquette/sketches/3f2K4aJk)
 * Shivani [code](https://editor.p5js.org/lokoshiv/present/LJeFj5_q)
 * Maanvi [code](https://editor.p5js.org/maanvi98/sketches/BZlp-8T6)
-* Defne [code](https://editor.p5js.org/defneone/sketches/kYzloJh4)
+* Defne, [code](https://editor.p5js.org/defneone/sketches/kYzloJh4)
 
 
 ***
