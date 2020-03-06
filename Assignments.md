@@ -18,6 +18,7 @@ Please point the IP address of your sketch to 'localhost'.
 * Adele, [code](https://editor.p5js.org/ac4297/sketches/j2WxnRC9)
 * Joy, [code](https://editor.p5js.org/joyantwi/sketches/ArZ1DOjP)
 * Elizabeth, [code](https://editor.p5js.org/dangerbailey/present/VN4O9w8e)
+* Sarah Y, [code] (https://editor.p5js.org/sarah-yasmine/sketches/BDkwr9T9)
 
 ***
 
