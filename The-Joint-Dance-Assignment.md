@@ -33,3 +33,12 @@ Explore alternative skeletons as a way to drive movement.
 * Check out the [pre-recorded skeleton](https://editor.p5js.org/move.mimi/sketches/N91JQYwE) example to help you debug your code without a Kinect camera.
 * Spend time calibrating your camera. Positioning it. Scaling your data to the sketch canvas.
 * You will have 45 minutes in class to finalize your piece.
+
+### Examples
+      * Get all the code at once in the Kinect_Azure folder of this code repository:
+         * [Skeleton_Joints](https://editor.p5js.org/move.mimi/sketches/1KRutvqM)
+         * [Skeleton_Bones](https://editor.p5js.org/move.mimi/sketches/B1pyjUCEG)
+         * [Skeleton_Position](https://editor.p5js.org/move.mimi/sketches/nQoLdLOP)
+         * [Skeleton_Distance_Between_Joints](https://editor.p5js.org/move.mimi/sketches/zZT89afa)
+         * [Skeleton_Distance_Between_Bodies](https://editor.p5js.org/move.mimi/sketches/2QCaKg2G)
+         * [Skeleton_Speed](https://editor.p5js.org/move.mimi/sketches/SGukmYGU)
