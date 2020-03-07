@@ -1,5 +1,4 @@
-### Inspiration Videos
-   * [Drunken Man in Convenience Store](https://www.youtube.com/watch?v=8M_oBYNb6UU)
+Inspiration Video: [Drunken Man in Convenience Store](https://www.youtube.com/watch?v=8M_oBYNb6UU)
 
 ### Create a 90-300 second dance for 1, 2 or 3 dancers.
 * Hook up at least 1 joint to some element of your sketch.
