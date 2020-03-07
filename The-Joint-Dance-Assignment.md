@@ -17,13 +17,13 @@ Inspiration Video: [Drunken Man in Convenience Store](https://www.youtube.com/wa
 
 ### Ways to explore choreography:
 Explore alternative skeletons as a way to drive movement.
-   * Single-joint Skeleton: Drawing with a joint.
-          * Change the scale of the drawing.
-          * Change the plane of drawing.
+   * How does a single-joint skeleton move? Drawing with a joint.
+      * Change the scale of the drawing.
+      * Change the plane of drawing.
       * Let the drawing change your level.
       * Let the drawing turn you.
       * Let the drawing move you through space.
-   * Change the distance between joints. What are all the ways to connect and disconnect these 2 joints? What are the less obvious ways to do it? Try ways that are impossible and see where that takes your body.
+   * Change the distance between joints. What are the different ways to connect and disconnect these 2 joints? What are the less obvious ways to do it? Try ways that are impossible and see where that takes your body.
    * Play with the body's symmetries and asymmetries.
    * Play with how it can fold, bend and rotate.
    * Constrain yourself and see how it changes how you move.
