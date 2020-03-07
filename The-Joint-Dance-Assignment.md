@@ -8,7 +8,6 @@
       * [p5 Media Element](https://p5js.org/reference/#/p5.MediaElement)
 
 ### You are still asking the fundamental question: How are you in conversation with your interactive media?
-
 * Not everyone needs to be "on stage" at the same time.
 * Not everyone needs to be moving all the time.
 * Explore alternative skeletons as a way to drive movement.
