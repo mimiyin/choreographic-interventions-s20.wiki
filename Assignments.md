@@ -1,3 +1,8 @@
+## Week 6: The Joint Dance
+   * Names, [Link to sketch](http://url.com), [Link to other materials]()
+ 
+***
+
 ## Week 5: Crazy Skeletons
 Please point the IP address of your sketch to 'localhost'.
 
