@@ -1,5 +1,6 @@
 ## Week 6: The Joint Dance
    * Names, [Link to sketch](http://url.com), [Link to other materials]()
+* Christine, Joy, Maanvi [Sketch Code](https://editor.p5js.org/christinejzou56/sketches/oU28UhUl)
  
 ***
 
