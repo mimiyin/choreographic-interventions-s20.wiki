@@ -2,7 +2,7 @@
    * Names, [Link to sketch](http://url.com), [Link to other materials]()
 * Christine, Joy, Maanvi [Sketch Code](https://editor.p5js.org/christinejzou56/sketches/oU28UhUl)
 * Defne, [movement inspiration](https://vimeo.com/95687106), [visual inspiration](https://vimeo.com/342597616), [code with movement mouseXY](https://editor.p5js.org/defneone/sketches/eNk4_1fU), [code with movement recorded bones](https://editor.p5js.org/defneone/sketches/h6R9p1Gs), [code with movement recorded joints](https://editor.p5js.org/defneone/sketches/Vzly0I24)
-* Vasudha, Sarah, Rae [visual inspiration](https://www.youtube.com/watch?v=0IH_rrpj0CU) [more visual inspiration] (https://www.youtube.com/watch?v=8ZpqROPSLPA)
+* Vasudha, Sarah, Rae [visual inspiration](https://www.youtube.com/watch?v=0IH_rrpj0CU), [more visual inspiration] (https://www.youtube.com/watch?v=8ZpqROPSLPA)
  
 ***
 
