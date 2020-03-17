@@ -18,9 +18,9 @@ The "No Skeleton" Skeleton: [Drunken Man in Convenience Store](https://www.youtu
 ### To deliver your project online...
    * Put all of your work in this shared [Google Slides](https://docs.google.com/presentation/d/1UYTgPfwuOtikb5kIf122pvambWOgYL-dAgblNMcSjHw/edit?usp=sharing) by Noon on Friday Mar 27.
    * List of adjectives to describe your project
-   * Each project should include movement research videos ([See exercises to help you generate movement ideas.](https://github.com/mimiyin/choreographic-interventions-s20/wiki/Movement-Exploration-Exercises)).
+   * Each project should include movement research videos ([See exercises.](https://github.com/mimiyin/choreographic-interventions-s20/wiki/Movement-Exploration-Exercises)).
    * Sound and visual elements.
-   * Link to any code sketches you generated as part of your process including mouse-interaction prototypes.
+   * Link to any sketches you created including mouse-interaction prototypes.
    * Final video that collages together the dance, visual media and sound.
 
 ### Practical issues
