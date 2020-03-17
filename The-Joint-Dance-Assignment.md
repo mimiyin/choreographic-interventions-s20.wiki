@@ -15,19 +15,13 @@ The "No Skeleton" Skeleton: [Drunken Man in Convenience Store](https://www.youtu
    * The media does not need to be complicated. 
    * Can you see a relationship? And how rich is that relationship?  
 
-### Ways to explore choreography:
-Explore alternative skeletons as a way to drive movement.
-   * How does a single-joint skeleton move? Drawing with a joint.
-      * Change the scale of the drawing.
-      * Change the plane of drawing.
-      * Let the drawing change your level.
-      * Let the drawing turn you.
-      * Let the drawing move you through space.
-   * Change the distance between joints. What are the different ways to connect and disconnect these 2 joints? What are the less obvious ways to do it? Try ways that are impossible and see where that takes your body.
-   * Play with the body's symmetries and asymmetries.
-   * Play with how it can fold, bend and rotate.
-   * Constrain yourself and see how it changes how you move.
-   * Give yourself extra limbs, wings, 3-meter long eyelashes and see how that changes how you move.
+### To deliver your project online...
+   * Put all of your work in this shared [Google Slides] by Noon on Friday Mar 26. (https://docs.google.com/presentation/d/1UYTgPfwuOtikb5kIf122pvambWOgYL-dAgblNMcSjHw/edit?usp=sharing)
+   * List of adjectives to describe your project
+   * Each project should include movement research videos ([See exercises to help you generate movement ideas.](https://github.com/mimiyin/choreographic-interventions-s20/wiki/Movement-Exploration-Exercises)).
+   * Sound and visual elements.
+   * Link to any code sketches you generated as part of your process including mouse-interaction prototypes.
+   * Final video that collages together the dance, visual media and sound.
 
 ### Practical issues
 * Check out the [pre-recorded skeleton](https://editor.p5js.org/move.mimi/sketches/N91JQYwE) example to help you debug your code without a Kinect camera.
