@@ -16,7 +16,7 @@ The "No Skeleton" Skeleton: [Drunken Man in Convenience Store](https://www.youtu
    * Can you see a relationship? And how rich is that relationship?  
 
 ### To deliver your project online...
-   * Put all of your work in this shared [Google Slides] (https://docs.google.com/presentation/d/1UYTgPfwuOtikb5kIf122pvambWOgYL-dAgblNMcSjHw/edit?usp=sharing) by Noon on Friday Mar 27.
+   * Put all of your work in this shared [Google Slides](https://docs.google.com/presentation/d/1UYTgPfwuOtikb5kIf122pvambWOgYL-dAgblNMcSjHw/edit?usp=sharing) by Noon on Friday Mar 27.
    * List of adjectives to describe your project
    * Each project should include movement research videos ([See exercises to help you generate movement ideas.](https://github.com/mimiyin/choreographic-interventions-s20/wiki/Movement-Exploration-Exercises)).
    * Sound and visual elements.
