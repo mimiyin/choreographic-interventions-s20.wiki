@@ -4,7 +4,7 @@
    * Tina, Madi, Gioia [Link to sketch](https://editor.p5js.org/falsesugar/sketches/VuC9-GElJ), [Link to final video](https://youtu.be/FuHQDiQ5UmA)
    * Defne, Sam, Sarah [Link to sketch](https://editor.p5js.org/defneone/full/Jymq-3-y-), [Link to final video](https://vimeo.com/401384158)
 * Christine, Joy, Maanvi [Link to sketch](https://editor.p5js.org/christinejzou56/sketches/huz9UDTvm), [Link to final video](https://youtu.be/4Tb-EdbH0_g)
-* Adele, Youngmin, Nicole [Link to sketch](https://editor.p5js.org/yumminny/sketches/zpmTVHqz) , [Link to music](https://www.youtube.com/watch?v=cTjF2_-bneM) [Link to dance vid 1](https://www.youtube.com/watch?v=SF4PoSE_JHM&feature=youtu.be)[Link to dance vid 2](https://youtu.be/7rK4KCkyAiQ)
+* Adele, Youngmin, Nicole [Link to sketch](https://editor.p5js.org/yumminny/sketches/zpmTVHqz) , [Link to music](https://www.youtube.com/watch?v=cTjF2_-bneM), [Link to dance vid 1](https://www.youtube.com/watch?v=SF4PoSE_JHM&feature=youtu.be), [Link to dance vid 2](https://youtu.be/7rK4KCkyAiQ)
 ***
 
 ## Week 6: The Joint Dance Draft
