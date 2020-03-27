@@ -117,6 +117,10 @@ Fill out the following syntax template to post a link to your sketch. If you are
 ## Week 8: The Chair Dance
    * Name, Name, Name [Title of Piece](Link to video)
 
+***
+
+## Week 9: Hello Glitch
+   * Name, [Title of Project](Link to project on glitch.com)
 
 
 
