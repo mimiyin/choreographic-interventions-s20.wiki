@@ -3,7 +3,7 @@
    * Vasudha, Sarah B., Rae, [Linke to sketch](https://editor.p5js.org/hooorae/sketches/U3TFMN0v), [Link to final video](https://www.youtube.com/watch?v=G5FjgYH8r8Y&feature=youtu.be)
    * Tina, Madi, Gioia [Link to sketch](https://editor.p5js.org/falsesugar/sketches/VuC9-GElJ), [Link to final video]
    * Defne, Sam, Sarah [Link to sketch](https://editor.p5js.org/defneone/full/Jymq-3-y-), [Link to final video](https://vimeo.com/401384158)
-* Christine, Joy, Maanvi [Link to sketch](https://editor.p5js.org/christinejzou56/sketches/huz9UDTvm), [Link to final video]
+* Christine, Joy, Maanvi [Link to sketch](https://editor.p5js.org/christinejzou56/sketches/huz9UDTvm), [Link to final video](https://youtu.be/4Tb-EdbH0_g)
 * Adele, Youngmin, Nicole [Link to sketch](https://editor.p5js.org/yumminny/sketches/zpmTVHqz) , [Link to music](https://www.youtube.com/watch?v=cTjF2_-bneM)
 ***
 
