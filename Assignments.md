@@ -109,8 +109,13 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ***
 
-## Week 5: Naming your Objects
-   * Name, [Title of Sketch](Link to Sketch)
+## Week 8: Response to Online Performances
+   * Name, [Title of Response](Link to response)
+
+***
+
+## Week 8: Video of Chair Dance
+   * Name, Name, Name [Title of Piece](Link to video)
 
 
 
