@@ -114,7 +114,7 @@ Fill out the following syntax template to post a link to your sketch. If you are
 
 ***
 
-## Week 8: Video of Chair Dance
+## Week 8: The Chair Dance
    * Name, Name, Name [Title of Piece](Link to video)
 
 
