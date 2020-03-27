@@ -1,6 +1,6 @@
 ## Week 7: The Joint Dance
    * Names, [Link to sketch](http://url.com), [Link to final video]()
-
+   * Vasudha, Sarah B., Rae, [Linke to sketch](https://editor.p5js.org/hooorae/sketches/U3TFMN0v), [Link to final video)(https://www.youtube.com/watch?v=G5FjgYH8r8Y&feature=youtu.be)
 ***
 
 ## Week 6: The Joint Dance Draft
