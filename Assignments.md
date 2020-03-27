@@ -1,4 +1,9 @@
-## Week 6: The Joint Dance
+## Week 7: The Joint Dance
+   * Names, [Link to sketch](http://url.com), [Link to final video]()
+
+***
+
+## Week 6: The Joint Dance Draft
    * Names, [Link to sketch](http://url.com), [Link to other materials]()
 * Christine, Joy, Maanvi [Sketch Code](https://editor.p5js.org/christinejzou56/sketches/oU28UhUl)
 * Defne, [movement inspiration](https://vimeo.com/95687106), [visual inspiration](https://vimeo.com/342597616), [code with movement mouseXY](https://editor.p5js.org/defneone/sketches/eNk4_1fU), [code with movement recorded bones](https://editor.p5js.org/defneone/sketches/h6R9p1Gs), [code with movement recorded joints](https://editor.p5js.org/defneone/sketches/Vzly0I24)
