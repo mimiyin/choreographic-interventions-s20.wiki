@@ -2,7 +2,7 @@
    * Names, [Link to sketch](http://url.com), [Link to final video]()
    * Vasudha, Sarah B., Rae, [Linke to sketch](https://editor.p5js.org/hooorae/sketches/U3TFMN0v), [Link to final video](https://www.youtube.com/watch?v=G5FjgYH8r8Y&feature=youtu.be)
    * Tina, Madi, Gioia [Link to sketch](https://editor.p5js.org/falsesugar/sketches/VuC9-GElJ), [Link to final video](https://vimeo.com/401422038)
-   * Defne, Sam, Sarah [Link to sketch](https://editor.p5js.org/defneone/full/Jymq-3-y-), [Link to first video](https://vimeo.com/401384158) [Link to final video](https://drive.google.com/open?id=1C6DZrGkC8Gb01-s0mP8AUKVElLT-nPa6)
+   * Defne, Sam, Sarah [Link to sketch](https://editor.p5js.org/defneone/full/Jymq-3-y-), [Link to first video](https://vimeo.com/401384158) ,[Link to final video](https://drive.google.com/open?id=1C6DZrGkC8Gb01-s0mP8AUKVElLT-nPa6)
 * Christine, Joy, Maanvi [Link to sketch](https://editor.p5js.org/christinejzou56/sketches/huz9UDTvm), [Link to final video](https://youtu.be/4Tb-EdbH0_g)
 * Adele, Youngmin, Nicole [Link to sketch](https://editor.p5js.org/yumminny/sketches/zpmTVHqz) , [Link to music](https://www.youtube.com/watch?v=cTjF2_-bneM), [Link to dance vid 1](https://www.youtube.com/watch?v=SF4PoSE_JHM&feature=youtu.be), [Link to dance vid 2](https://youtu.be/7rK4KCkyAiQ)
 * Adi, Fernando [Video 1](https://youtu.be/X_P9Fy2UYIE) [Video 2](https://youtu.be/pydOw-grGIg)
