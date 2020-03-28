@@ -4,7 +4,7 @@
 ***
 
 ## Week 8: The Chair Dance
-   * Name, Name, Name [Title of Piece](Link to video) | [Write-up of your parameters.](Link to write-up)
+   * Name, [Title of Study](Link to video) | [Write-up of your parameters.](Link to write-up)
 
 ***
 
