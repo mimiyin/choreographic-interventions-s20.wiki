@@ -1,3 +1,13 @@
+## Week 8: Response to Online Performances
+   * Name, [Title of Response](Link to response) | [The example you found.](Link to example.)
+
+***
+
+## Week 8: The Chair Dance
+   * Name, Name, Name [Title of Piece](Link to video) | [Write-up of your parameters.](Link to write-up)
+
+***
+
 ## Week 7: The Joint Dance
    * Names, [Link to sketch](http://url.com), [Link to final video]()
    * Vasudha, Sarah B., Rae, [Linke to sketch](https://editor.p5js.org/hooorae/sketches/U3TFMN0v), [Link to final video](https://www.youtube.com/watch?v=G5FjgYH8r8Y&feature=youtu.be)
@@ -111,16 +121,6 @@ Fill out the following syntax template to post a link to your sketch. If you are
 * Sarah, [Week 4](https://editor.p5js.org/sarah-yasmine/sketches/2xTyNYeh)
 * Adele, [Week 4](https://editor.p5js.org/ac4297/sketches/pB8WNY06)
 * Sarah B., [Week 4](https://editor.p5js.org/sib2118/sketches/EkRpCA2p)
-
-***
-
-## Week 8: Response to Online Performances
-   * Name, [Title of Response](Link to response)
-
-***
-
-## Week 8: The Chair Dance
-   * Name, Name, Name [Title of Piece](Link to video)
 
 ***
 
