@@ -134,7 +134,7 @@ Fill out the following syntax template to post a link to your sketch. If you are
    * Sam, [Distance](https://editor.p5js.org/christinejzou56/sketches/jRp9g4-P)
    * Vasudha, [Sketch](https://editor.p5js.org/christinejzou56/sketches/jRp9g4-P)
    * Christine, [Sketch](https://editor.p5js.org/christinejzou56/sketches/jRp9g4-P)
-   * Sarah, [Sketch](https://editor.p5js.org/christinejzou56/sketches/jRp9g4-P)
+   * Sarah M, [Sketch](https://editor.p5js.org/christinejzou56/sketches/jRp9g4-P)
  
 
 
