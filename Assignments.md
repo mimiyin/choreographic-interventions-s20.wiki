@@ -2,6 +2,7 @@
    * Name, [Title of Response](Link to response) | [The example you found.](Link to example.)
 * Maanvi, [Response](https://docs.google.com/document/d/12H0PnI4fQC7WBHNcWM-iawdjuw-CT-XS3B_viGAGSgg/edit?usp=sharing) | [TikTok](https://vm.tiktok.com/tJqSNv/)
 * Christine, [Online Performances Response](https://docs.google.com/document/d/11FfSNPoJf4TzALXBoPbNxqOpLVWoO3U3wMjFWrGlHww/edit?usp=sharing) | ["BREATHE" by Sean Lew](https://www.youtube.com/watch?v=ZUc59K7jq4A)
+* Sarah B., [Responses]() | [Beyoncé - 7/11](https://youtu.be/k4YRWT_Aldo)
 
 ***
 
