@@ -1,6 +1,6 @@
 ## Week 8: Response to Online Performances
    * Name, [Title of Response](Link to response) | [The example you found.](Link to example.)
-* Maanvi, [Response](https://docs.google.com/document/d/12H0PnI4fQC7WBHNcWM-iawdjuw-CT-XS3B_viGAGSgg/edit?usp=sharing) | [The T-Mobile Dance](https://www.youtube.com/watch?v=VQ3d3KigPQM)
+* Maanvi, [Response](https://docs.google.com/document/d/12H0PnI4fQC7WBHNcWM-iawdjuw-CT-XS3B_viGAGSgg/edit?usp=sharing) | [TikTok](https://vm.tiktok.com/tJqSNv/)
 
 ***
 
