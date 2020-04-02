@@ -4,6 +4,7 @@
 * Christine, [Online Performances Response](https://docs.google.com/document/d/11FfSNPoJf4TzALXBoPbNxqOpLVWoO3U3wMjFWrGlHww/edit?usp=sharing) | ["BREATHE" by Sean Lew](https://www.youtube.com/watch?v=ZUc59K7jq4A)
 * Sarah B., [Responses](https://docs.google.com/document/d/11uAC9UnGukF3BOQck-YEoB3waelJ-U2h6Ky_qqEGeYE) | [Beyoncé - 7/11](https://youtu.be/k4YRWT_Aldo)
 * Sophie, [Response](https://docs.google.com/document/d/1g4RRaz8ZYwzpFvvXUHqrLRgNiEPtcWnKD9pWtGaAXak/edit?usp=sharing) | [Sharon Hayes Patty Hearst Speech Acts](https://www.youtube.com/watch?v=ExBCbpAHEpM)
+* Adele, [Response](https://docs.google.com/document/d/1xYt_QSpthAk1W491KdYOg2yJXmypghIadO38zqEDoog/edit?usp=sharing)
 
 ***
 
