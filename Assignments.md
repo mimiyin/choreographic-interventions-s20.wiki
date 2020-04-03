@@ -17,6 +17,8 @@
  * Defne Onen, [The Chair Dance](https://drive.google.com/file/d/1XRiffXgTYMbyKN4fLTirMsUImdZZvJpL/view?usp=sharing) | [Write-up of Parameters.](https://docs.google.com/document/d/1RQUhm0bPvReM5U9TGoMq1Wd7BcQScabQQ8ey5ureYaM/edit?usp=sharing)
 * Adele Chi, [Chair Dance](https://youtu.be/M88Asm5GdUs), [Write-up of Parameters](https://docs.google.com/document/d/1q_Nck6v4zrudm73FUBYNY03wqJASyETnwNiYeDCQ81c/edit?usp=sharing)
 * Sarah Yasmine, [Chair Dance](https://drive.google.com/file/d/19xvDYa8v-DHfin9Jjt7CXMVfyIDUlaAV/view?usp=sharing), [Parameters](https://docs.google.com/document/d/1bfa8ejmYPgM2ZiHcUwqrxZVwDQsKDAZQI6-Fh7Snx0Y/edit?usp=sharing)
+* Fernando Gregório, [Chair Dance](https://www.youtube.com/watch?v=fR9kjco8CCY), [Parameters](https://docs.google.com/document/d/1d-fP_0bAXjFJ8apdhABX-9ZLf6ZN6zyPYtLz4tMexs0/edit?usp=sharing)
+
 
 ***
 
