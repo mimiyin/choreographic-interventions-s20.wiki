@@ -1,7 +1,7 @@
 ## Week 8: Response to Online Performances
    * Name, [Title of Response](Link to response) | [The example you found.](Link to example.)
 * Sam, [Responses](https://docs.google.com/document/d/1wBazyp7aNpoISnCsnfbEM5CAcL6vj2KdDugCzXe-1eo/edit?usp=sharing), [Her and Me](https://vimeo.com/236221885)
-* Emma [beyonce countdown snuggie](https://www.youtube.com/watch?v=iwDbx3Lqppg)
+* Emma [response](https://docs.google.com/document/d/1oWUV61KRFz5Ikz2ln6ZO_C-VBjnDaRJzWRwFYe73hFM/edit?usp=sharing), [beyonce countdown snuggie](https://www.youtube.com/watch?v=iwDbx3Lqppg)
 * Maanvi, [Response](https://docs.google.com/document/d/12H0PnI4fQC7WBHNcWM-iawdjuw-CT-XS3B_viGAGSgg/edit?usp=sharing) | [TikTok](https://vm.tiktok.com/tJqSNv/)
 * Vasudha, [Response](https://docs.google.com/document/d/1DqOagH936TDZ0yL0GBldsq5cef6EumOTh0_1UXgPIrA/edit?usp=sharing) | [Yummy - Parris Goebel](https://www.youtube.com/watch?v=wpjhg1t_g_Y)
 * Christine, [Online Performances Response](https://docs.google.com/document/d/11FfSNPoJf4TzALXBoPbNxqOpLVWoO3U3wMjFWrGlHww/edit?usp=sharing) | ["BREATHE" by Sean Lew](https://www.youtube.com/watch?v=ZUc59K7jq4A)
