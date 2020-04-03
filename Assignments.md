@@ -28,6 +28,7 @@
 * Nicole, [Chair Dance](https://www.youtube.com/watch?v=xnYfFbhZ_Fw&feature=youtu.be), [Parameters](https://docs.google.com/document/d/19o7jx-er-kwwc4lOUmo1A3zJezov8ezMz9K7oThg5BY/edit#)
 * Gioia, [Chair Dance](https://youtu.be/Rl0R09xOrKY), [Parameters](https://docs.google.com/document/d/1EppPSgImAqnnrLBJHNcQZKwMKBtyMT2fQOqlm896lWM/edit?usp=sharing)
 * Shivani [Chair Dance](https://drive.google.com/open?id=1x5eT33YcusrdiJ9lZMBxgdgshr9YTOdt), [Parameters](https://docs.google.com/document/d/1qUlRC0sKSgrvq1GR3oks5OXmAPYgmuC7aoFRpxtrsro/edit?usp=sharing)
+* Joy, [Chair Dance](https://www.youtube.com/watch?v=Laj2UsHkUDA&feature=youtu.be), [Parameters] (https://docs.google.com/document/d/1U1_l0z6cNTZtW3F4TV5fPC-HCTuaUc1ZgtIGUmwKG7Q/edit?usp=sharing)
 
 ***
 
