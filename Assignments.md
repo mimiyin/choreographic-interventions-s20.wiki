@@ -7,7 +7,7 @@
 * Sophie, [Response](https://docs.google.com/document/d/1g4RRaz8ZYwzpFvvXUHqrLRgNiEPtcWnKD9pWtGaAXak/edit?usp=sharing) | [Sharon Hayes Patty Hearst Speech Acts](https://www.youtube.com/watch?v=ExBCbpAHEpM)
 * Adele, [Response](https://docs.google.com/document/d/1xYt_QSpthAk1W491KdYOg2yJXmypghIadO38zqEDoog/edit?usp=sharing) | [SLIP](https://www.youtube.com/watch?v=qk00gbDwGqM)
 * Sarah, [Response](https://docs.google.com/document/d/1ionoDNgkwdED6UHWDdZmhvL8sgyYT0Bb3PcQey0L_7k/edit?usp=sharing) | [Slavonic Dance](https://www.youtube.com/watch?v=w_MyygX5VCI)
-* Gioia, [Response] (https://docs.google.com/document/d/1dfZLtVrSOZKZMxoFUTlcUMkTrn1IqfxcCOw8-LjGYoE/edit?usp=sharing)| [Seasons March] (https://www.youtube.com/watch?v=vJpgjsOr6hk)
+* Gioia, [Response](https://docs.google.com/document/d/1dfZLtVrSOZKZMxoFUTlcUMkTrn1IqfxcCOw8-LjGYoE/edit?usp=sharing)| [Seasons March](https://www.youtube.com/watch?v=vJpgjsOr6hk)
 
 ***
 
