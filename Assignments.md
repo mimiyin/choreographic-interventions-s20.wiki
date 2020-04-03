@@ -15,6 +15,9 @@
 * Nicole, [Response](https://docs.google.com/document/d/1MJVF0SiSdEpLas_62olLF4jYo-Twt9Ah9oVJ-M9kewg/edit?usp=sharing) | ["Discrete Figures" by Rhizomatiks x ELEVENPLAY](https://www.youtube.com/watch?v=s_S3fomiXO0)
 * Joy, [Response](https://docs.google.com/document/d/1tr7SPoTd9dlkLhPWcUjCGmlJtzBnssG_dsjvxw0BDdE/edit?usp=sharing), [Vegyn - Nauseous/Devilish](https://www.youtube.com/watch?v=MlIiv_Yb11U)
 * Tina [Response](https://docs.google.com/document/d/1Kgf0_wuUBAUxLSu_iAiqVEkbc5qS7r0Iah0bgcU-KqU/edit?usp=sharing), [Club Quarantine](https://drive.google.com/file/d/1r9IRqL2bTfC495vGqmq9y9sBjOe7OOdH/view?usp=sharing)
+* Adi [Response](https://docs.google.com/document/d/118Dvj_uoOThYRwCd6CKVW69FVtkpMjEHyQesJ7BFB2U/edit?usp=sharing)
+
+
 ***
 
 ## Week 8: The Chair Dance
