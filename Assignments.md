@@ -11,6 +11,7 @@
 ## Week 8: The Chair Dance
    * Name, [Title of Study](Link to video) | [Write-up of your parameters.](Link to write-up)
  * Defne Onen, [The Chair Dance](https://drive.google.com/file/d/1XRiffXgTYMbyKN4fLTirMsUImdZZvJpL/view?usp=sharing) | [Write-up of Parameters.](https://docs.google.com/document/d/1RQUhm0bPvReM5U9TGoMq1Wd7BcQScabQQ8ey5ureYaM/edit?usp=sharing)
+* Adele Chi, [Chair Dance](https://youtu.be/M88Asm5GdUs), [Write-up of Parameters](https://docs.google.com/document/d/1q_Nck6v4zrudm73FUBYNY03wqJASyETnwNiYeDCQ81c/edit?usp=sharing)
 
 ***
 
