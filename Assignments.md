@@ -13,7 +13,7 @@
 * Defne, [Response](https://docs.google.com/document/d/1k7Q-tImB2ftNRLphyrC7jyFb0rBP6mb6UWmPLyrf4dQ/edit?usp=sharing) | [Ryan Heffington, SWEATFEST](https://drive.google.com/file/d/13-9VbxVxMdV4U2w7QbecP3RPylHY7JbN/view?usp=sharing)
 * Fernando, [Response](https://docs.google.com/document/d/1xs1VvVvMhVmVvjMuaYAWno36YsuBjxQ9z2CEYeORRvE/edit?usp=sharing) | [Donté Colley](https://www.instagram.com/p/B8_1_dNhYEG/?utm_source=ig_web_button_share_sheet) | [Extra 1 - Dancing in other Space - a cyber group exhibition](http://www.espaciobyte.org/dancing-in-other-space) | [Extra 2 - DistantFeeling(s)](https://bram.org/distantF/)
 * Nicole, [Response](https://docs.google.com/document/d/1MJVF0SiSdEpLas_62olLF4jYo-Twt9Ah9oVJ-M9kewg/edit?usp=sharing) | ["Discrete Figures" by Rhizomatiks x ELEVENPLAY](https://www.youtube.com/watch?v=s_S3fomiXO0)
-
+* Joy, [Response](https://docs.google.com/document/d/1tr7SPoTd9dlkLhPWcUjCGmlJtzBnssG_dsjvxw0BDdE/edit?usp=sharing), [Vegyn - Nauseous/Devilish](https://www.youtube.com/watch?v=MlIiv_Yb11U)
 ***
 
 ## Week 8: The Chair Dance
