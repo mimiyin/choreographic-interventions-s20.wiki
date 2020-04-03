@@ -22,7 +22,7 @@
 * Sarah Yasmine, [Chair Dance](https://drive.google.com/file/d/19xvDYa8v-DHfin9Jjt7CXMVfyIDUlaAV/view?usp=sharing), [Parameters](https://docs.google.com/document/d/1bfa8ejmYPgM2ZiHcUwqrxZVwDQsKDAZQI6-Fh7Snx0Y/edit?usp=sharing)
 * Fernando Gregório, [Chair Dance](https://www.youtube.com/watch?v=fR9kjco8CCY), [Parameters](https://docs.google.com/document/d/1d-fP_0bAXjFJ8apdhABX-9ZLf6ZN6zyPYtLz4tMexs0/edit?usp=sharing)
 * Tina [Chair Dance](https://www.youtube.com/watch?v=NPyb8bXZm-w&feature=youtu.be), [Parameters](https://docs.google.com/document/d/1tT2UXBSJah2RyYP4aCICvRxdjhZKakSUrmQ4VJUcXaw/edit?usp=sharing)
-* Nicole, [Chair Dance] (https://www.youtube.com/watch?v=xnYfFbhZ_Fw&feature=youtu.be), [Parameters] (https://docs.google.com/document/d/19o7jx-er-kwwc4lOUmo1A3zJezov8ezMz9K7oThg5BY/edit#)
+* Nicole, [Chair Dance](https://www.youtube.com/watch?v=xnYfFbhZ_Fw&feature=youtu.be), [Parameters](https://docs.google.com/document/d/19o7jx-er-kwwc4lOUmo1A3zJezov8ezMz9K7oThg5BY/edit#)
 
 ***
 
