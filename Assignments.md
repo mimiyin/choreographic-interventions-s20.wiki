@@ -12,6 +12,7 @@
 * Defne, [Response](https://docs.google.com/document/d/1k7Q-tImB2ftNRLphyrC7jyFb0rBP6mb6UWmPLyrf4dQ/edit?usp=sharing) | [Ryan Heffington, SWEATFEST](https://drive.google.com/file/d/13-9VbxVxMdV4U2w7QbecP3RPylHY7JbN/view?usp=sharing)
 * Fernando, [Response](https://docs.google.com/document/d/1xs1VvVvMhVmVvjMuaYAWno36YsuBjxQ9z2CEYeORRvE/edit?usp=sharing) | [Donté Colley](https://www.instagram.com/p/B8_1_dNhYEG/?utm_source=ig_web_button_share_sheet) | [Extra 1 - Dancing in other Space - a cyber group exhibition](http://www.espaciobyte.org/dancing-in-other-space) | [Extra 2 - DistantFeeling(s)](https://bram.org/distantF/)
 * Nicole, [Response](https://docs.google.com/document/d/1MJVF0SiSdEpLas_62olLF4jYo-Twt9Ah9oVJ-M9kewg/edit?usp=sharing) | ["Discrete Figures" by Rhizomatiks x ELEVENPLAY](https://www.youtube.com/watch?v=s_S3fomiXO0)
+
 ***
 
 ## Week 8: The Chair Dance
@@ -24,6 +25,7 @@
 * Fernando Gregório, [Chair Dance](https://www.youtube.com/watch?v=fR9kjco8CCY), [Parameters](https://docs.google.com/document/d/1d-fP_0bAXjFJ8apdhABX-9ZLf6ZN6zyPYtLz4tMexs0/edit?usp=sharing)
 * Tina [Chair Dance](https://www.youtube.com/watch?v=NPyb8bXZm-w&feature=youtu.be), [Parameters](https://docs.google.com/document/d/1tT2UXBSJah2RyYP4aCICvRxdjhZKakSUrmQ4VJUcXaw/edit?usp=sharing)
 * Nicole, [Chair Dance](https://www.youtube.com/watch?v=xnYfFbhZ_Fw&feature=youtu.be), [Parameters](https://docs.google.com/document/d/19o7jx-er-kwwc4lOUmo1A3zJezov8ezMz9K7oThg5BY/edit#)
+* Gioia, [Chair Dance](https://drive.google.com/file/d/1BtIFRXCTaPsfvC2ZEbIneZmczZxbTCqU/view?usp=sharing), [Parameters](https://docs.google.com/document/d/1EppPSgImAqnnrLBJHNcQZKwMKBtyMT2fQOqlm896lWM/edit?usp=sharing)
 
 ***
 
