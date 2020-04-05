@@ -6,6 +6,10 @@
 * Create a 4th exercise of your own.
 * Out of the 60 minutes of material, find 1-3 minutes of the best material. [Post the video and the description of the 4th exercise here](https://docs.google.com/document/d/1ugocPhnZgwjmkn164vlPY83vKt3CB3l16Afe8Td3cWY/edit?usp=sharing) 
 * Get creative with camera angles and physical set up. In class we stuck to small movements and sitting in front of the screen in class, but you don't have to. Go back to your chair dances. Build new structures. 
+* More inspiration:
+      * Ultimate pattern generation: [Re: Rosas](https://www.rosasdanstrosas.be/home/)| [Original Dance](https://www.youtube.com/watch?v=oQCTbCcSxis)
+      * Try replicating the process described in [Exquisite Corps](https://creative-capital.org/2016/07/06/42-choreographers-performing-1-dance-exquisite-corps/)
+
 
 ***
 
