@@ -1,4 +1,4 @@
-## Things to keep in mind:
+## Can you see the choreography in the noise of movement?
 * DUE April 9th Thursday night.
 * Record it all! (See note about recording below.)
 * Do 15 minutes of each kind of exercise.
